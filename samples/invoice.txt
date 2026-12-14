@@ -1,0 +1,2 @@
+Sample invoice
+Payment amount: 500 fictional units.
